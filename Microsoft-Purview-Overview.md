@@ -41,7 +41,7 @@ Microsoft에서는
 - _Confidential_
 - _Highly Confidential_
 
-이렇게 5개의 등급으로 구분을 하고 있고, _Confidentia_l과 _Highly Confidentia_l의 등급에 대해서는 암호화를 적용하고 있습니다.
+이렇게 5개의 등급으로 구분을 하고 있고, Confidential과 Highly Confidential의 등급에 대해서는 암호화를 적용하고 있습니다.
 
 ![sensitivity label](https://github.com/theseha/MicrosoftPurview/blob/main/Sensitivity%20Label.png)
 - Purview Portal에서 Sensitivity Label을 관리 할 수 있습니다.
