@@ -27,6 +27,7 @@ Data Loss Prevention 정책을 통해 데이터의 이동을 탐지하되, 사�
 - Microsoft 365의 DLP는 Exchange email, SharePoint sites, OneDrive accounts, Teams messages, Device, Instance, On-premises repositories, Power BI workspaces에 적용할 수 있습니다.
 - 각 DLP 적용 application 별로 사용자에게 영향은 주지 않되 모니터링하는 방법은 모두 다르므로, 지원되는 범위를 확인해야 합니다.
 - 그리고, 실제 정책 설정 시, Location 은 한번에 모두 선택하면 안되며, email DLP 정책 배포시 Exchange email만 선택하고, file DLP 정책 배포시 SharePoint sites 또는 OneDrive accounts만 선택하고, device(endpoint) DLP 정책 배포시 Devices만 선택하셔야 합니다.
+- 단, Device DLP의 경우 해당 Device가 Microsoft Purview 또는 Microsoft Defender for Endpoint에 Onboarding이 되어 있어야만 합니다. ([상세 내용 확인](https://learn.microsoft.com/en-us/purview/device-onboarding-overview))
 
 ![Endpoint DLP - conditions](https://github.com/theseha/MicrosoftPurview/blob/main/endpoint%20dlp%20conditions.png)
 - Device에 적용할 DLP 정책의 경우 위 이미지처럼 'Content contains'라는 조건을 선택하고 제공되는 Template 또는 미리 정의한 Sensitive Information Type를 선택할 수 있으며, 위 이미지의 경우 '_주민등록번호_', '_운전면허번호_', '_여권번호_' 중 아무거나 1개라도 (Any of these) 포함된 파일을 대상으로 DLP를 탐지하겠다는 의미가 됩니다.
