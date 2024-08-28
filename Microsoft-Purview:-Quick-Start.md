@@ -52,6 +52,12 @@ Data Loss Prevention 정책을 통해 데이터의 이동을 탐지하되, 사�
 - Incident Report는 'on'으로 활성화 시키고 alert email을 받고자 하는 group을 선택합니다.
 - 아래의 alert 주기 및 원본 파일 첨부 여부는 원하는 대로 선택합니다.
 
+![Endpoint DLP Policy Mode](https://github.com/theseha/MicrosoftPurview/blob/main/endpoint%20dlp%20policy%20mode.png)
+- 그 다음, 배포할 정책의 Mode를 simulation mode로 유지 후 아래 'Show policy tips while in simulation mode'는 해제합니다.
+
+![Activity Explorer](https://github.com/theseha/MicrosoftPurview/blob/main/Activity%20Explorer.png)
+- 정책 배포 후 충분히 시간이 지난 뒤, Activity Explorer에서 'DLP rule matched' 항목을 기록된 로그들을 확인합니다.
+
 ### 3. 내부 위험과 관련한 인사이트 얻기
 
 
