@@ -54,3 +54,11 @@ Microsoft에서는
 
 ![create new label](https://github.com/theseha/MicrosoftPurview/blob/main/create%20new%20sensitivity%20label.png)
 - 만료 기한, 오프라인 액세스 허용 여부, 대상 별 권한, 워터마크 등 다양한 세부 항목을 설정 할 수 있습니다.
+
+요약하자면,
+Microsoft Purview 기반의 데이터 보안 체계를 구성하기 위해서
+1. 중요하게 생각하는 중요 정보 유형 List를 정리
+2. 해당 중요 정보 유형을 Microsoft 가 제공하는 Template 으로 사용 또는 새로 생성
+3. 해당 기업 환경에서 다루는 모든 데이터의 중요도를 포함하는 데이터 보안 분류 체계 정립
+4. 보안 분류 체계를 반영한 민감도 레이블 생성
+작업을 선행하시면 됩니다.
