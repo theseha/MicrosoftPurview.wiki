@@ -83,3 +83,13 @@ Insider Risk Management는 내부 사용자의 위험한 행위를 모니터링 
 ![Insider Risk Management - overview](https://github.com/theseha/MicrosoftPurview/blob/main/insider-risk-analytics-overview.png)
 - Analytics의 Scanning 결과로 위 이미지의 결과를 확인할 수 있습니다.
 - 내부의 Microsoft 365 환경에서 사용자들에 의해 행해지는 데이터 관련 행위에 대한 전반적인 모니터링이 가능하고, 어떠한 새로운 데이터 보안 정책을 배포할지 insight를 공유 받습니다.
+
+
+정리하면,
+
+Microsoft Purview를 처음 도입할 때, 사용자 영향을 최소화 하면서, 데이터 보안 관점에서 어느 정도로 탐지하고 모니터링 할 수 있는지 빠르게 확인할 수 있는 방법을 소개해 드렸습니다.
+- Content Explorer를 통해 Microsoft 365에 저장되고 유통되는 파일의 종류와 위험도를 확인할 수 있고
+- DLP의 Audit 모드를 통해 중요한 데이터가 어느 경로로 유출되는지 사용자 영향없이 확인도 가능하며,
+- Insider Risk Management의 Analytics를 통해 의심스러운 데이터 사용에 대한 전반적인 Insight를 확인 할 수 있습니다.
+
+이를 기반으로, 각 정책을 고도화하고 추가 기능을 사용할 수 있습니다.
