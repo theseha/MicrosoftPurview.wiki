@@ -60,4 +60,11 @@ Data Loss Prevention 정책을 통해 데이터의 이동을 탐지하되, 사�
 
 ### 3. 내부 위험과 관련한 인사이트 얻기
 
+Insider Risk Management는 내부 사용자의 위험한 행위를 모니터링 하는 Tool 입니다.
 
+![Insider Risk Management - Analytics](https://github.com/theseha/MicrosoftPurview/blob/main/insider-risk-settings-analytics-enable.png)
+- Analytics를 위한 Scanning을 활성화 한 후 48시간을 기다립니다.
+
+![Insider Risk Management - overview](https://github.com/theseha/MicrosoftPurview/blob/main/insider-risk-analytics-overview.png)
+- Analytics의 Scanning 결과로 위 이미지의 결과를 확인할 수 있습니다.
+- 내부의 Microsoft 365 환경에서 사용자들에 의해 행해지는 데이터 관련 행위에 대한 전반적인 모니터링이 가능하고, 어떠한 새로운 데이터 보안 정책을 배포할지 insight를 공유 받습니다.
