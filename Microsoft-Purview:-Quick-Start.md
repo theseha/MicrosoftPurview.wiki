@@ -56,6 +56,19 @@ Data Loss Prevention 정책을 통해 데이터의 이동을 탐지하되, 사�
 ![Endpoint DLP Policy Mode](https://github.com/theseha/MicrosoftPurview/blob/main/endpoint%20dlp%20policy%20mode.png)
 - 그 다음, 배포할 정책의 Mode를 simulation mode로 유지 후 아래 'Show policy tips while in simulation mode'는 해제합니다.
 
+정책은 생성하는 과정에서 어느 웹 도메인으로 가는 파일을 탐지할지, 어느 application에 대해 탐지할지 아직 설정하지는 않않습니다.
+이 설정은 Purview Portal -> Settings -> Data Loss Prevention에서 진행할 수 있습니다.
+
+![Endpoint DLP Restricted App](https://github.com/theseha/MicrosoftPurview/blob/main/endpoint%20dlp%20restricted%20apps.png)
+- Restricted Apps에 모니터링 하고자 하는 App을 추가합니다. 이 때, Process 이름만 입력하면 쉽게 추가할 수 있습니다.
+
+![Endpoint DLP Domain](https://github.com/theseha/MicrosoftPurview/blob/main/endpoint%20dlp%20browser%20domain.png)
+- Browser and domain restrictions to sensitive data 항목을 찾고 그 아래 메뉴에서 Service domains를 확인합니다.
+- 좌측에 'Allow' 또는 'Block'을 선택할 수 있습니다. 그 아래 추가할 Domain을 Blocklist로 관리하고 싶다면, 'Block'을 선택하고, Allowlist로 관리하고 싶다면 'Allow'를 선택합니다. 별도로 지정하지 않은 그 외 모든 Domain은 그 반대 List로 인식됩니다.
+
+![Endpoint DLP audit file activity](https://github.com/theseha/MicrosoftPurview/blob/main/endpoint%20dlp%20activity%20logs.png)
+- 'Audit file acitivity'를 활성화 합니다. 그러면, Activity Explorer에서 더 많은 파일 관련 행위에 대한 로그를 확인할 수 있습니다.
+
 ![Activity Explorer](https://github.com/theseha/MicrosoftPurview/blob/main/Activity%20Explorer.png)
 - 정책 배포 후 충분히 시간이 지난 뒤, Activity Explorer에서 'DLP rule matched' 항목을 기록된 로그들을 확인합니다.
 
