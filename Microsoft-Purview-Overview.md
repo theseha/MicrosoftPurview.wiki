@@ -12,6 +12,8 @@ Microsoft Purview는 데이터 보안 및 Governance 솔루션 집합의 Brand N
 
 
 
+### 1. Sensitive Information Type (중요 정보 유형) 정의
+
 Sensitive Information Type은, Microsoft가 기본 제공하는 Template들이 있는데, 각 Template이 어느 조건으로 정의가 되어 있는지 [MS Learn - Sensitive information type entity definitions](https://learn.microsoft.com/en-us/purview/sit-sensitive-information-type-entity-definitions) 에서 제공하는 내용을 확인하시기 바랍니다.
 
 예를 들어, '[South Korea resident registration number](https://learn.microsoft.com/en-us/purview/sit-defn-south-korea-resident-registration-number) (한국 주민등록번호)' 의 경우, 'YYMMDD-XXXXXXX'처럼 생년월일로 이루어진 6개의 숫자와 Hyphen, 그리고 랜덤한 7개의 숫자를 탐지한다고 소개되어 있습니다.
@@ -32,6 +34,8 @@ Sensitive Information Type은, Microsoft가 기본 제공하는 Template들이 �
 - 정규표현식 대신 특정 Keyword만으로 구성된 중요 정보 유형도 생성 가능합니다.
 
 
+
+### 2. Sensitivity Label (민감도 레이블) 생성
 
 [Sensitivity Label](https://learn.microsoft.com/en-us/purview/sensitivity-labels)은, 각 기업 환경에서 다루는 전체 데이터 중 중요도에 따라, 다루는 사람에 따라, 권한에 따라 체계를 분류하는 작업이 필요합니다.
 
