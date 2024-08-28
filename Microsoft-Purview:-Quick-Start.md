@@ -28,6 +28,30 @@ Data Loss Prevention 정책을 통해 데이터의 이동을 탐지하되, 사�
 - 각 DLP 적용 application 별로 사용자에게 영향은 주지 않되 모니터링하는 방법은 모두 다르므로, 지원되는 범위를 확인해야 합니다.
 - 그리고, 실제 정책 설정 시, Location 은 한번에 모두 선택하면 안되며, email DLP 정책 배포시 Exchange email만 선택하고, file DLP 정책 배포시 SharePoint sites 또는 OneDrive accounts만 선택하고, device(endpoint) DLP 정책 배포시 Devices만 선택하셔야 합니다.
 
+![Endpoint DLP - conditions](https://github.com/theseha/MicrosoftPurview/blob/main/endpoint%20dlp%20conditions.png)
+- Device에 적용할 DLP 정책의 경우 위 이미지처럼 'Content contains'라는 조건을 선택하고 제공되는 Template 또는 미리 정의한 Sensitive Information Type를 선택할 수 있으며, 위 이미지의 경우 '_주민등록번호_', '_운전면허번호_', '_여권번호_' 중 아무거나 1개라도 (Any of these) 포함된 파일을 대상으로 DLP를 탐지하겠다는 의미가 됩니다.
+- 조건에는 이 외에도, 'Content is not labeled', 'File type is', 'File extension is', 'Document name contains words or phrases', 'Document size equals or is greater than' 등을 선택할 수 있으며, 이러한 조건들로 모니터링하고자 하는 조건을 조합합니다.
+![Endpoint DLP Conditions - File extension is](https://github.com/theseha/MicrosoftPurview/blob/main/endpoint%20dlp%20conditions%20-%20file%20extension%20is.png)
+- 예를 들어, 'File extension is' 선택 후 대표적으로 많이 사용하는 파일 확장자를 입력하면, 이 파일들에 대해 탐지가 이루어지는 것을 확인하게 됩니다.
+
+![Endpoint DLP Actions_1](https://github.com/theseha/MicrosoftPurview/blob/main/endpoint%20dlp%20actions_1.png)
+- Web browser를 통해 특정 도메인으로 업로드 되는 파일을 탐지하도록 체크 박스를 선택합니다.
+- 이 때, 우측의 'Audit Only' 가 중요합니다. 사용자에는 아무 알람이 가지 않으며 차단도 시키지 않지만, 보안 관리자는 해당 로그를 따로 확인 가능합니다.
+- 단, Web browser는 Microsoft Edge여야 하며, Google Chrome & Mozilla Firefox의 경우 별도의 Extension을 설치해야 합니다. [상세 내용 확인](https://learn.microsoft.com/en-us/purview/endpoint-dlp-using?tabs=purview#scenario-6-monitor-or-restrict-user-activities-on-sensitive-service-domains)
+
+![Endpoint DLP Actions_2](https://github.com/theseha/MicrosoftPurview/blob/main/endpoint%20dlp%20actions_2.png)
+- clipboard 복수, USB 복사/이동, network share 복사/이동, print 에 대한 행위에 대해서도 탐지 가능하도록 체크 박스를 선택합니다.
+- 마찬가지로, 모두 'Audit Only'를 선택합니다.
+
+![Endpoint DLP Actions_3](https://github.com/theseha/MicrosoftPurview/blob/main/endpoint%20dlp%20actions_3.png)
+- desktop application을 통한 데이터 이동을 탐지하기 위해, restricted app activities도 체크 박스 선택합니다.
+- 마찬가지로, 'Audit Only'를 선택합니다.
+- 대신, 하단의 User notifications은 'off'로 유지합니다.
+
+![Endpoint DLP Incident Report](https://github.com/theseha/MicrosoftPurview/blob/main/endpoint%20dlp%20report.png)
+- Incident Report는 'on'으로 활성화 시키고 alert email을 받고자 하는 group을 선택합니다.
+- 아래의 alert 주기 및 원본 파일 첨부 여부는 원하는 대로 선택합니다.
+
 ### 3. 내부 위험과 관련한 인사이트 얻기
 
 
