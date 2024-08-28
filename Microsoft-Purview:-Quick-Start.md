@@ -12,4 +12,18 @@ Microsoft Purview를 통해 새로운 데이터 보안 체계를 구성하는 �
 
 ### 1. 중요한 파일 종류 및 분포, 그리고 저장 위치 확인하기
 
-2. 
+![Content Explorer](https://github.com/theseha/MicrosoftPurview/blob/main/Content%20Explorer.png)
+![Content Explorer - Preview](https://github.com/theseha/MicrosoftPurview/blob/main/Content%20Explorer%20-%20preview.png)
+- Content Explorer에서는 Microsoft 365에 저장되어 있는 중요한 데이터를 확인할 수 있습니다.
+- Sensitive Information Type, Sensitivity Label, Retention Label, Trainable Classifier 별로 Matching되는 데이터가 있다면, 그 데이터 수량과 위치도 함께 확인 가능합니다. (따라서, 확인하고 싶은 데이터가 있다면, 미리 Sensitive Information Type 또는 Sensitivity Label을 생성해 두면 됩니다.)
+- 현재 (2024년 8월) 기준 Content Explorer가 여전히 데이터를 제공하고 있지만, 추후 이 이름이 Data Explorer로 바뀔 예정이며 UI도 함께 변경될 예정입니다.
+
+
+### 2. 데이터의 외부 이동 현황 확인하기
+
+
+
+
+### 3. 내부 위험과 관련한 인사이트 얻기
+
+
