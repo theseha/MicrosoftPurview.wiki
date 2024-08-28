@@ -21,8 +21,12 @@ Microsoft Purview를 통해 새로운 데이터 보안 체계를 구성하는 �
 
 ### 2. 데이터의 외부 이동 현황 확인하기
 
+Data Loss Prevention 정책을 통해 데이터의 이동을 탐지하되, 사용자의 데이터 전송 행위를 차단하지 않고 모니터링만 하는 방식으로 빠르게 시작할 수 있습니다.
 
-
+![DLP Policy](https://github.com/theseha/MicrosoftPurview/blob/main/DLP%20Policy.png)
+- Microsoft 365의 DLP는 Exchange email, SharePoint sites, OneDrive accounts, Teams messages, Device, Instance, On-premises repositories, Power BI workspaces에 적용할 수 있습니다.
+- 각 DLP 적용 application 별로 사용자에게 영향은 주지 않되 모니터링하는 방법은 모두 다르므로, 지원되는 범위를 확인해야 합니다.
+- 그리고, 실제 정책 설정 시, Location 은 한번에 모두 선택하면 안되며, email DLP 정책 배포시 Exchange email만 선택하고, file DLP 정책 배포시 SharePoint sites 또는 OneDrive accounts만 선택하고, device(endpoint) DLP 정책 배포시 Devices만 선택하셔야 합니다.
 
 ### 3. 내부 위험과 관련한 인사이트 얻기
 
