@@ -1,6 +1,6 @@
 Microsoft Purview를 통해 새로운 데이터 보안 체계를 구성하는 것은 단순한 작업이 아니라는 것을 잘 아실겁니다.
 
-- 어느 데이터가 중요한건지, 어느 분류 등급으로 데이터를 중요하게 다룰지 체계 정립 [Microsoft Purview Overview page 확인](https://github.com/theseha/MicrosoftPurview/wiki/Microsoft-Purview-Overview)
+- 어느 데이터가 중요한건지, 어느 분류 등급으로 데이터를 중요하게 다룰지 체계 정립 ([Microsoft Purview Overview page 확인])(https://github.com/theseha/MicrosoftPurview/wiki/Microsoft-Purview-Overview)
 - 데이터 lifecycle (at rest, in use, in transit) 에 걸친 보호 및 모니터링 방안 마련
 - 사용자에게 직접적인 영향도 최소화 대책 및 변화 관리
 
