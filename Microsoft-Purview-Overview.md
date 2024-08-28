@@ -5,7 +5,7 @@ Microsoft Purview는 데이터 보안 및 Governance 솔루션 집합의 Brand N
 
 이 안에, _Microsoft Purview Information Protection_, _Microsoft Purview Data Loss Prevention_, _Microsoft Purview Insider Risk Management_, _Microsoft Purview Communication Compliance_, _Microsoft Purview eDiscovery_ 등 여러 기능이 포함되어 있습니다.
 
-각 기능을 적용하는데 있어, 선행되어야 할 작업은 어느 데이터가 중요한지에 대한 기준, 그리고 어느 데이터 분류 체계를 가져갈지에 대한 검토입니다.
+각 기능을 적용하는데 있어, 선행되어야 할 작업은 **어느 데이터가 중요한지**에 대한 기준, 그리고 **어느 데이터 분류 체계**를 가져갈지에 대한 검토입니다.
 '어느 데이터가 중요한지'는 Sensitive Information Type (중요 정보 유형) 으로 구현을 할 수 있으며, '어느 데이터 분류 체계'는 Sensitivity Label (민감도 레이블) 로 표현할 수 있도록 구분되어야 합니다.
 
 ![](https://github.com/theseha/MicrosoftPurview/blob/main/Microsoft%20Purview%20Information%20Protection.png)
