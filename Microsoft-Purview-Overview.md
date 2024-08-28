@@ -22,6 +22,7 @@ Sensitive Information Type은, Microsoft가 기본 제공하는 Template들이 �
 
 ![Sensitive Information Type - Korea from Purview Portal](https://github.com/theseha/MicrosoftPurview/blob/main/Sensitive%20Information%20Type%20-%20Korea%20from%20Purview%20Portal.png)
 - Purview Portal에서 Microsoft가 제공하는 기본 Sensitive Information Type은 약 300개 정도가 되며, 그 중 한국과 관련된 Type은 4개가 있습니다.
+- 필요시, 상단의 'Create sensitive info type'을 통해 새로운 중요 정보 유형을 생성할 수 있습니다.
 
 [Sensitivity Label](https://learn.microsoft.com/en-us/purview/sensitivity-labels)은, 각 기업 환경에서 다루는 전체 데이터 중 중요도에 따라, 다루는 사람에 따라, 권한에 따라 체계를 분류하는 작업이 필요합니다.
 
