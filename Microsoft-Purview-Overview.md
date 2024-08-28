@@ -1,10 +1,7 @@
-Microsoft Purview는 
-1) 기업이 보유한 데이터에 대한 Visibility를 제공하고, 
-2) 데이터의 Lifecycle 동안 보호를 할 수 있으며, 
+Microsoft Purview는 데이터 보안 및 Governance 솔루션 집합의 Brand Name이며, 아래와 같은 기능을 제공합니다.
+1) 기업이 보유한 데이터에 대한 Visibility를 제공, 
+2) 데이터의 Lifecycle 동안 보호, 
 3) 데이터 유출 등의 위험한 행위를 탐지 및 차단
-을 합니다.
-
-Microsoft Purview는 데이터 보안 및 Governance 기능을 제공하는 솔루션의 집합을 대표하는 Brand Name입니다.
 
 이 안에, _Microsoft Purview Information Protection_, _Microsoft Purview Data Loss Prevention_, _Microsoft Purview Insider Risk Management_, _Microsoft Purview Communication Compliance_, _Microsoft Purview eDiscovery_ 등 여러 기능이 포함되어 있습니다.
 
