@@ -8,7 +8,7 @@ Microsoft Purview는 데이터 보안 및 Governance 솔루션 집합의 Brand N
 각 기능을 적용하는데 있어, 선행되어야 할 작업은 **어느 데이터가 중요한지**에 대한 기준, 그리고 **어느 데이터 분류 체계**를 가져갈지에 대한 검토입니다.
 '어느 데이터가 중요한지'는 Sensitive Information Type (중요 정보 유형) 으로 구현을 할 수 있으며, '어느 데이터 분류 체계'는 Sensitivity Label (민감도 레이블) 로 표현할 수 있도록 구분되어야 합니다.
 
-(![Microsoft Purview 를 통한 데이터 관리의 선행 작업 - Sensitive Information Type과 Sensitivity Label이 ](https://github.com/theseha/MicrosoftPurview/blob/main/Microsoft%20Purview%20Information%20Protection.png)
+![Microsoft Purview 를 통한 데이터 관리의 선행 작업 - Sensitive Information Type과 Sensitivity Label이 ](https://github.com/theseha/MicrosoftPurview/blob/main/Microsoft%20Purview%20Information%20Protection.png)
 
 Sensitive Information Type은, Microsoft가 기본 제공하는 Template들이 있는데, 각 Template이 어느 조건으로 정의가 되어 있는지 [MS Learn - Sensitive information type entity definitions](https://learn.microsoft.com/en-us/purview/sit-sensitive-information-type-entity-definitions) 에서 제공하는 내용을 확인하시기 바랍니다.
 
