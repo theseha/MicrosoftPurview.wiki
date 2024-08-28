@@ -34,8 +34,16 @@ Sensitive Information Type은, Microsoft가 기본 제공하는 Template들이 �
 
 [Sensitivity Label](https://learn.microsoft.com/en-us/purview/sensitivity-labels)은, 각 기업 환경에서 다루는 전체 데이터 중 중요도에 따라, 다루는 사람에 따라, 권한에 따라 체계를 분류하는 작업이 필요합니다.
 
-Microsoft에서는 Non-Business, Public, General, Confidential, Highly Confidential, 이렇게 5개의 등급으로 구분을 하고 있고, Confidential과 Highly Confidential의 등급에 대해서는 암호화를 적용하고 있습니다.
+Microsoft에서는 
+- _Non-Business _
+- _Public_
+- _General_
+- _Confidential_
+- _Highly Confidential_
+이렇게 5개의 등급으로 구분을 하고 있고, _Confidentia_l과 _Highly Confidentia_l의 등급에 대해서는 암호화를 적용하고 있습니다.
+
 등급 분류는 각 기업마다 다루는 데이터의 종류 및 중요도에 따라 모두 다를 수가 있기 때문에, 내부적으로 진지한 검토가 이루어져야 할 것 같습니다.
 현재 (2024년 8월) 기준, 금융위원회가 망분리 제도 개선을 위한 논의 과정에서 검토 중인 데이터 등급 분류 체계는 기밀정보 (Classified), 민감정보 (Sensitive), 공개정보 (Open), 이렇게 3 단계 입니다. 실제, 데이터 보안 등급을 위해서는 2~5개 사이를 권장하고 있고, IT와 보안 경험이 없는 사람도 포함하여 여러 사용자가 확인하게 되는 분류인 만큼 각 분류 체계의 이름은 간단하면서도 직관적이어야 합니다.
 
 나아가, 보안 등급 체계에서도 Target 별 권한, 워터마크, 데이터 만료 기간 등 세부적인 조건을 설정할 수 있으므로, 위 MS Learn의 Sensitivity Label 문서의 세부 기능을 함께 검토하는 것을 권장합니다.
+
