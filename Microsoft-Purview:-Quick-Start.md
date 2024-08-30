@@ -75,7 +75,24 @@ Data Loss Prevention 정책을 통해 데이터의 이동을 탐지하되, 사�
 
 Exchange Email에 DLP를 적용하여 메일에 대해서도 확인이 가능합니다.
 
+![Exchange DLP](https://github.com/theseha/MicrosoftPurview/blob/main/Exchange%20DLP.png)
+- 이번에는 새로운 DLP 정책을 생성할 때 Exchange Email만 선택을 합니다.
 
+![Exchange DLP Actions](https://github.com/theseha/MicrosoftPurview/blob/main/Exchange%20DLP%20Actions.png)
+- Rule을 생성할 때, Condition은 원하는 조건으로 선택합니다. Content Contains, Subject Match Patterns, Sender is 등 탐지가 필요한 조건으로 설정하면 됩니다. 상세한 조건은 [Exchange DLP Conditions and Actions](https://learn.microsoft.com/en-us/purview/dlp-exchange-conditions-and-actions#actions-for-dlp-policies) 에서 확인 가능합니다.
+- Action에는 사용자에게 영향이 가지 않는 옵션을 선택합니다. 여기서는 Set headers 정도가 사용될 수 있습니다. 임의의 <Header Name>:<Header Value>를 입력합니다.
+
+![Exchange DLP Notification](https://github.com/theseha/MicrosoftPurview/blob/main/Exchange%20DLP%20Notification.png)
+- 사용자에게 알람을 피하기 위해서는 User Notification은 비활성화 상태로 유지합니다.
+- 대신, Admin이 DLP Alert을 메일로 받아 보기 위해서는 Incident Report에 필요한 항목을 입력 및 선택합니다.
+- 아래 Activity Explorer에서 본문 내용까지 확인이 가능하기 때문에 굳이 Report를 사용할 필요는 없습니다.
+
+![Exchange DLP Activity Explorer](https://github.com/theseha/MicrosoftPurview/blob/main/Exchange%20DLP%20Activity%20Explorer.png)
+- DLP에 Matching이 되는 이메일이 발송되었다면, Activity Explorer를 통해 로그를 확인할 수 있습니다.
+
+![MDO Explorer](https://github.com/theseha/MicrosoftPurview/blob/main/MDO%20Explorer.png)
+- 이메일의 경우, 꼭 DLP의 Activity Explorer가 아니더라도, Microsoft Defender for Office 365가 제공하는 Explorer 에서 모든 메일에 대해 확인이 가능합니다. 
+ 
 
 
 ### 3. 내부 위험과 관련한 인사이트 얻기
