@@ -16,6 +16,7 @@ Microsoft Purview를 통해 새로운 데이터 보안 체계를 구성하는 �
 ![Content Explorer - Preview](https://github.com/theseha/MicrosoftPurview/blob/main/Content%20Explorer%20-%20preview.png)
 - Content Explorer에서는 Microsoft 365에 저장되어 있는 중요한 데이터를 확인할 수 있습니다.
 - Sensitive Information Type, Sensitivity Label, Retention Label, Trainable Classifier 별로 Matching되는 데이터가 있다면, 그 데이터 수량과 위치도 함께 확인 가능합니다. (따라서, 확인하고 싶은 데이터가 있다면, 미리 Sensitive Information Type 또는 Sensitivity Label을 생성해 두면 됩니다.)
+- Content Explorer에서 Content를 확인하기 위해서는 해당 관리자에게 특정 Permission을 부여해야 합니다. 전역 관리자라가 민감할 수 있는 Content 까지 모두 확인하는 것은 너무 많은 권한을 주는 것과도 같기 때문에, Compliance 목적으로 Content Explorer를 직접 모니터링하여 어떤 민감한 정보들이 포함되어 있는지 담당자를 지정하여 운영하기 위함입니다. Content Explorer List Viewer 또는 Content Explorer Content Viewer 권한을 부여해야 합니다. 상세한 설명은 [Content Explorer  - Requirements](https://learn.microsoft.com/en-us/purview/data-classification-content-explorer#permissions) 를 참고하시기 바랍니다.
 - 현재 (2024년 8월) 기준 Content Explorer가 여전히 데이터를 제공하고 있지만, 추후 이 이름이 Data Explorer로 바뀔 예정이며 UI도 함께 변경될 예정입니다.
 
 
