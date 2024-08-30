@@ -81,7 +81,7 @@ Exchange Email에 DLP를 적용하여 메일에 대해서도 확인이 가능합
 
 ![Exchange DLP Actions](https://github.com/theseha/MicrosoftPurview/blob/main/Exchange%20DLP%20Actions.png)
 - Rule을 생성할 때, Condition은 원하는 조건으로 선택합니다. Content Contains, Subject Match Patterns, Sender is 등 탐지가 필요한 조건으로 설정하면 됩니다. 상세한 조건은 [Exchange DLP Conditions and Actions](https://learn.microsoft.com/en-us/purview/dlp-exchange-conditions-and-actions#actions-for-dlp-policies) 에서 확인 가능합니다.
-- Action에는 사용자에게 영향이 가지 않는 옵션을 선택합니다. 여기서는 Set headers 정도가 사용될 수 있습니다. 임의의 <Header Name>:<Header Value>를 입력합니다.
+- Action에는 사용자에게 영향이 가지 않는 옵션을 선택합니다. 여기서는 Set headers 정도가 사용될 수 있습니다. 임의의 <<Header Name>>:<<Header Value>>를 입력합니다.
 
 ![Exchange DLP Notification](https://github.com/theseha/MicrosoftPurview/blob/main/Exchange%20DLP%20Notification.png)
 - 사용자에게 알람을 피하기 위해서는 User Notification은 비활성화 상태로 유지합니다.
