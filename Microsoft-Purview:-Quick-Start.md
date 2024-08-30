@@ -72,6 +72,12 @@ Data Loss Prevention 정책을 통해 데이터의 이동을 탐지하되, 사�
 ![Activity Explorer](https://github.com/theseha/MicrosoftPurview/blob/main/Activity%20Explorer.png)
 - 정책 배포 후 충분히 시간이 지난 뒤, Activity Explorer에서 'DLP rule matched' 항목을 기록된 로그들을 확인합니다.
 
+
+Exchange Email에 DLP를 적용하여 메일에 대해서도 확인이 가능합니다.
+
+
+
+
 ### 3. 내부 위험과 관련한 인사이트 얻기
 
 Insider Risk Management는 내부 사용자의 위험한 행위를 모니터링 하는 Tool 입니다.
@@ -92,4 +98,4 @@ Microsoft Purview를 처음 도입할 때, 사용자 영향을 최소화 하면�
 - DLP의 Audit 모드를 통해 중요한 데이터가 어느 경로로 유출되는지 사용자 영향없이 확인도 가능하며,
 - Insider Risk Management의 Analytics를 통해 의심스러운 데이터 사용에 대한 전반적인 Insight를 확인 할 수 있습니다.
 
-이를 기반으로, 각 정책을 고도화하고 추가 기능을 사용할 수 있습니다.
+이를 기반으로, 내부 현황과 위협 요소를 확인하고 기업 환경을 안전하게 관리할 수 있는 정책을 고도화하고 공식적으로 배포하여 사용 사용할 수 있습니다.
