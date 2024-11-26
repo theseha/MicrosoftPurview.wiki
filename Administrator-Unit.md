@@ -2,7 +2,7 @@ Administrator Unit (Admin Unit)이란, 하나의 Tenant 안에서 관리자를 �
 
 예를 들어, 'Contoso'라는 그룹은 Contoso Holdings, Contoso Retail, Contoso IT, Contoso Chemical, Contoso Card 등 여러 계열사로 구성되어 있고, 모두가 하나의 Tenant를 사용한다고 생각해봅시다. Contoso의 Tenant에 대한 Global Adminisitrator권한은 Contoso Holdings의 IT Admin이 갖고 있으며, Retail, IT, Chemical, Card 등 각 계열사의 모든 사용자에 대해 정책을 배포할 수도 있고, Activity를 모니터링 할 수도 있습니다. Retail의 보안팀은 Holdings의 Global Administrator가 Retail 직원들에 대한 제어와 모니터링을 하고 싶을 수 있습니다. 그렇자니, IT, Chemical, Card 각 계열사의 보안팀은 자신 회사의 직원들에 대한 정책과 모니터링 권한이 Retail 보안팀에 넘어가는 것을 불편하게 생각 할 수 있습니다. 따라서, 공정하게 각 계열사 보안팀에게 관리 권한을 하나의 Tenant안에 부여할 때 사용할 수 있는 기능이 바로 Admin Unit 입니다.
 
->>>> Admin Unit 이미지 추가
+![Admin Unit](https://github.com/theseha/MicrosoftPurview/blob/main/Admin%20Unit_0.png)
 
 그럼, Admin Unit을 구성해 보겠습니다. 매우 간단합니다.
 
