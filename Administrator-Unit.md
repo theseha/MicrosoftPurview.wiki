@@ -28,9 +28,9 @@ Admin Unit을 생성했으니, 각 Admin Unit에 사용자들을 추가해야 �
 
 사용자가 적을 경우 한명 한명 수동으로 '구성원 추가'를 통해 추가할 수 있습니다.
 
-그 외 대체적으로는 수 백명, 수 천명, 혹은 수 만명을 추가해야 하는 경우도 있으므로, 대량 작업 또는 다이나믹 기능을 사용합니다.
-대량작업
-다이나믹
+그 외 대체적으로는 수 백명, 수 천명, 혹은 수 만명을 추가해야 하는 경우도 있으므로, 대량 작업 또는 다이나믹 기능을 사용합니다. 상단에 "대량 작업"을 선택하면, CSV 형식으로 UPN 입력 후 해당 파일을 업로드 하는 방식으로 대량 추가가 가능합니다. 간단하지만, 이 작업은 [여기](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/admin-units-members-add#add-users-to-an-administrative-unit-in-a-bulk-operation)서 상세 내용 확인 가능합니다.
+
+단, Group으로 일괄등록 하는 경우 Group 자체만 등록될 뿐 해당 Group 안의 사용자들이 추가되는 것은 아니므로, 이 부분 참고하셔야 합니다.
 
 이 때, 각 Admin Unit의 관리자 역할을 수행할 관리자들도 해당 Admin Unit의 사용자로 추가를 해야 합니다. 위 이미지에서는 Grady Archie가 Contoso IT라는 Admin Unit의 관리자이며, Irvin Sayers와 Isaiash Langer가 일반 직원입니다.
 
