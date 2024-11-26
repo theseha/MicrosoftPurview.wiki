@@ -10,21 +10,21 @@ Administrator Unit (Admin Unit)이란, 하나의 Tenant 안에서 관리자를 �
 
 Global Administrator 권한으로 Entra ID 관리 포탈에 접속을 합니다. 메뉴 'ID'에서 '역할 및 관리자', '관리자 단위'를 차례대로 선택합니다. 그리고, Contoso Retail, Contoso IT, Contoso Chemical과 같이 각각 동일한 관리 체계의 범위대로 Admin Unit을 구성하기 위해 '추가'를 선택합니다.
 
->>>> Admin Unit 1 이미지 추가
+![Admin Unit Creation](https://github.com/theseha/MicrosoftPurview/blob/main/Admin%20Unit_1.png)
 
 각 Admin 사이에 직관적으로 구분할 수 있도록 Unit 이름을 지정합니다. '제한된 관리 관리 단위'의 경우 영어로는 Restricted Management Administrative Units이며, 일부 기능들에 대해 Admin Unit의 관리자 외 Tenant-level의 관리자가 제어할 수 있는 기능을 제한하기 위한 기능입니다. 세부적인 제한 동작은 [Restricted Management Administrative Units in Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/admin-units-restricted-management)에서 확인 가능합니다. 대표적으로 Purview의 데이터 보호 기능을 위해 Admin Unit을 구성하는 상황이라면, Restricted Management Administrative Units은 크게 중요하지 않습니다.
 
->>>> Admin Unit 2 이미지 추가
+![Admin Unit Naming](https://github.com/theseha/MicrosoftPurview/blob/main/Admin%20Unit_2.png)
 
 다음 탭의 '역할 할당'은 해당 Admin Unit에 포함될 사용자들에게 특정 관리 권한을 부여할 때 선택할 수 있지만, 마찬가지로 Purview의 데이터 보호 기능을 위해서는 따로 선택할 권한은 없습니다. '검토 + 만들기' 버튼을 선택하여 Admin Unit 생성을 완료하시면 됩니다.
 
->>>> Admin Unit 3 이미지 추가
+![Permissions for Admin Unit](https://github.com/theseha/MicrosoftPurview/blob/main/Admin%20Unit_3.png)
 
 2. Admin Unit 사용자 추가
 
 Admin Unit을 생성했으니, 각 Admin Unit에 사용자들을 추가해야 합니다. Contoso IT라는 Admin Unit에는 계열사 Contoso IT에 해당하는 전사 직원을 추가해야 하고, Contoso Retail이라는 Admin Unit에는 계열사 Contoso Retail에 해당하는 전사 직원을 추가해야 합니다. 하나의 Admin Unit을 클릭합니다.
 
->>>> Admin Unit 4 이미지 추가
+![Adding Users](https://github.com/theseha/MicrosoftPurview/blob/main/Admin%20Unit_4.png)
 
 사용자가 적을 경우 한명 한명 수동으로 '구성원 추가'를 통해 추가할 수 있습니다.
 
@@ -38,7 +38,7 @@ Admin Unit을 생성했으니, 각 Admin Unit에 사용자들을 추가해야 �
 
 Purview에서 Admin Unit 을 사용할 수 있는 기능은 아래와 같습니다.
 
->>>> Admin Unit in Purview 이미지 추가
+![Admin Unit supports in Purview](https://github.com/theseha/MicrosoftPurview/blob/main/Admin%20Unit%20in%20Purview.png)
 
 각 Admin Unit의 관리자는 Purview 관리 포탈로 접속을 합니다. 위에 명시된 솔루션 별 기능 중 실제 정책을 배포하고자 하는 기능을 선택하시면 됩니다. 예를 들어, DLP 정책을 배포하겠습니다. Global Admininistrator가 정책 내리는 것과 마찬가지로 정책을 생성 페이지로 이동합니다.
 
