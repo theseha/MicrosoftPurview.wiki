@@ -58,36 +58,36 @@ Purview에서 Admin Unit 을 사용할 수 있는 기능은 아래와 같습니�
 
 각 Admin Unit의 관리자는 Purview 관리 포탈로 접속을 합니다. 위에 명시된 솔루션 별 기능 중 실제 정책을 배포하고자 하는 기능을 선택하시면 됩니다. 예를 들어, DLP 정책을 배포하겠습니다. Global Admininistrator가 정책 내리는 것과 마찬가지로 정책을 생성 페이지로 이동합니다.
 
->>>> DLP Policy 이미지 추가
+![DLP Policy](https://github.com/theseha/MicrosoftPurview/blob/main/DLP%20Policy.png)
 
 정책을 만드시다 보면, Admin Unit을 할당하는 페이지를 만나게 됩니다. Admin Unit의 관리자로 지정되었을 경우, 이 페이지에 아무 Admin Unit을 지정하지 않을 경우 다음 페이지로 넘어가지 않습니다. 따라서, 무조건 Admin Unit을 지정해야 하며, 자신이 관리할 수 있는 Admin Unit을 선택하면 됩니다. 즉, Admin Unit외의 다른 사용자들에 대해서는 정책을 배포할 수 없고, 자신의 관리 영역에 있는 사용자 대상으로만 정책을 배포하게 됩니다.
 
->>>> Admin Unit in DLP
+![Admin Unit in DLP](https://github.com/theseha/MicrosoftPurview/blob/main/Admin%20Unit%20in%20DLP.png)
 
 따라서, 버튼을 선택하여 Admin Unit을 지정합니다.
 
->>>> Add Admin Unit
+![Add Admin Unit](https://github.com/theseha/MicrosoftPurview/blob/main/Add%20admin%20unit.png)
 
 Global Administrator는 본인이 관리하는 정책과 각 Admin Unit의 관리자가 배포한 정책들을 확인할 수 있습니다. 
 
->>>> Global Admin View
+![Global Admin View](https://github.com/theseha/MicrosoftPurview/blob/main/Global%20Admin%20View.png)
 [Global Admin의 View]
 
->>>> Admin Unit View
+![Admin Unit View](https://github.com/theseha/MicrosoftPurview/blob/main/Admin%20Unit%20View.png)
 [Admin Unit의 관리자 View]
 
 정책 배포가 끝나고, 실제 사용자들이 DLP 정책에 Matching 되는 활동을 할 경우, 이 로그를 Activity Explorer에서 확인할 수 있습니다. Global Administrator는 모든 Admin Unit의 로그를 확인할 수 있지만, 각 Admin Unit의 관리자들은 본인이 담당하는 Admin Unit의 로그들만 확인할 수 있으며, 다른 Admin Unit의 로그는 확인할 수 없습니다.
 
->>>> Global Admin Activity Explorer
+![Global Admin Activity Explorer](https://github.com/theseha/MicrosoftPurview/blob/main/Global%20Admin%20Activity%20Explorer.png)
 [Global Admin의 Activity Explorer]
 
->>>> Contoso IT 
+![Contoso IT Activity Explorer](https://github.com/theseha/MicrosoftPurview/blob/main/Contoso%20IT%20Activity%20Explorer.png)
 [Contoso IT Admin의 Activity Explorer]
 
->>>> Contoso Retail
+![Contoso Retail Activity Explorer](https://github.com/theseha/MicrosoftPurview/blob/main/Contoso%20Retail%20Activity%20Explorer.png)
 [Contoso Retail Admin의 Activity Explorer]
 
-
+이렇게 Admin Unit을 이용하여 동일 Tenant 내에서 여러 계열사 또는 그룹으로 나누어 관리를 따로 할 수 있음을 확인했습니다.
 
 
 
