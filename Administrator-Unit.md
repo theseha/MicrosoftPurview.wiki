@@ -34,11 +34,27 @@ Admin Unit을 생성했으니, 각 Admin Unit에 사용자들을 추가해야 �
 
 이 때, 각 Admin Unit의 관리자 역할을 수행할 관리자들도 해당 Admin Unit의 사용자로 추가를 해야 합니다. 위 이미지에서는 Grady Archie가 Contoso IT라는 Admin Unit의 관리자이며, Irvin Sayers와 Isaiash Langer가 일반 직원입니다.
 
-### 3. 각 Admin Unit 별 Purview 정책 배포 및 모니터링
+### 3. 각 Admin Unit 별 관리자 지정
 
 Purview에서 Admin Unit 을 사용할 수 있는 기능은 아래와 같습니다.
 
 ![Admin Unit supports in Purview](https://github.com/theseha/MicrosoftPurview/blob/main/Admin%20Unit%20in%20Purview.png)
+
+먼저, Global Administrator가 각 Admin Unit의 관리자에게 권한을 지정합니다. 해당 권한 범위 내에서 각 Admin Unit은 정책들을 배포하고 사용자들의 행위를 모니터링 하는 등의 관리자 역할을 수행할 수 있습니다. Pre-built된 권한도 있으며, Custom하게 권한을 지정할 수도 있습니다. 각 권한별 수행 가능한 역할의 세부 사항은 여기서 확인 가능합니다. Purview 와 관련해서도 여러 역할들이 있지만, 가장 큰 역할로는 Compliance Administrator를 부여할 수 있습니다. 아래의 Role Group들 중 Compliance Administrator를 선택합니다.
+
+![Purview Role Group](https://github.com/theseha/MicrosoftPurview/blob/main/Purview%20Role%20Group.png)
+
+우측의 패널에 Compliance Administrator가 수행할 수 있는 세부 역할들이 확인됩니다. 그리고, 제일 아래에 Lee Gu 는 Contoso Retail의 Admin이며, Grady Archie는 Contoso IT의 Admin으로 등록이 되어있음을 확인할 수 있습니다. 처음에는 아무 항목이 보이지 않을 것이므로, 위에 Edit 을 선택하여 추가합니다.
+
+![Purview Compliance Admin](https://github.com/theseha/MicrosoftPurview/blob/main/Purview%20Compliance%20Administrator.png)
+
+'Choose Users'에서 각 Admin Unit의 관리자를 선택합니다. 그리고, 그 관리자를 선택한 후 'Assign Admin units'를 선택합니다. 그리고, 해당 Admin Unit을 선택하여 지정합니다.
+
+![Assign Admin Unit](https://github.com/theseha/MicrosoftPurview/blob/main/Assign%20Admin%20Unit.png)
+
+이 작업을 통해 Grady Archie라는 사람은 Contoso IT라는 Admit Unit의 관리자로 지정이 되었으며, Contoso IT 사용자들에 대해 Compliance Administrator 역할 범위 내에서 정책을 배포하고 사용자들의 행위를 모니터링 할 수 있게 되었습니다.
+
+### 4. 각 Admin Unit 별 Purview 정책 배포 및 모니터링
 
 각 Admin Unit의 관리자는 Purview 관리 포탈로 접속을 합니다. 위에 명시된 솔루션 별 기능 중 실제 정책을 배포하고자 하는 기능을 선택하시면 됩니다. 예를 들어, DLP 정책을 배포하겠습니다. Global Admininistrator가 정책 내리는 것과 마찬가지로 정책을 생성 페이지로 이동합니다.
 
