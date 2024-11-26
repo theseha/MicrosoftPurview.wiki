@@ -6,7 +6,7 @@ Administrator Unit (Admin Unit)이란, 하나의 Tenant 안에서 관리자를 �
 
 그럼, Admin Unit을 구성해 보겠습니다. 매우 간단합니다.
 
-1. Admin Unit 생성
+### 1. Admin Unit 생성
 
 Global Administrator 권한으로 Entra ID 관리 포탈에 접속을 합니다. 메뉴 'ID'에서 '역할 및 관리자', '관리자 단위'를 차례대로 선택합니다. 그리고, Contoso Retail, Contoso IT, Contoso Chemical과 같이 각각 동일한 관리 체계의 범위대로 Admin Unit을 구성하기 위해 '추가'를 선택합니다.
 
@@ -20,7 +20,7 @@ Global Administrator 권한으로 Entra ID 관리 포탈에 접속을 합니다.
 
 ![Permissions for Admin Unit](https://github.com/theseha/MicrosoftPurview/blob/main/Admin%20Unit_3.png)
 
-2. Admin Unit 사용자 추가
+### 2. Admin Unit 사용자 추가
 
 Admin Unit을 생성했으니, 각 Admin Unit에 사용자들을 추가해야 합니다. Contoso IT라는 Admin Unit에는 계열사 Contoso IT에 해당하는 전사 직원을 추가해야 하고, Contoso Retail이라는 Admin Unit에는 계열사 Contoso Retail에 해당하는 전사 직원을 추가해야 합니다. 하나의 Admin Unit을 클릭합니다.
 
@@ -34,7 +34,7 @@ Admin Unit을 생성했으니, 각 Admin Unit에 사용자들을 추가해야 �
 
 이 때, 각 Admin Unit의 관리자 역할을 수행할 관리자들도 해당 Admin Unit의 사용자로 추가를 해야 합니다. 위 이미지에서는 Grady Archie가 Contoso IT라는 Admin Unit의 관리자이며, Irvin Sayers와 Isaiash Langer가 일반 직원입니다.
 
-3. 각 Admin Unit 별 Purview 정책 배포 및 모니터링
+### 3. 각 Admin Unit 별 Purview 정책 배포 및 모니터링
 
 Purview에서 Admin Unit 을 사용할 수 있는 기능은 아래와 같습니다.
 
